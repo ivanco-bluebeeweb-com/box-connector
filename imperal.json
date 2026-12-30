@@ -1,6 +1,6 @@
 {
   "manifest_schema_version": 3,
-  "sdk_version": "5.13.0",
+  "sdk_version": "6.21.0",
   "app_id": "box-connector",
   "version": "0.1.0",
   "name": "Box",
@@ -61,17 +61,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -142,8 +137,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "connection_id",
           "label",
           "enterprise_id"
@@ -203,17 +196,12 @@
           "BoxConnection": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -284,8 +272,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "connection_id",
               "label",
               "enterprise_id"
@@ -297,17 +283,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -373,8 +354,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "connections"
         ],
         "title": "ConnectionList",
@@ -425,17 +404,12 @@
           "BoxCollaboration": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -505,8 +479,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "collaboration_id",
               "role"
             ],
@@ -517,17 +489,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -593,8 +560,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "collaborations"
         ],
         "title": "CollaborationList",
@@ -667,17 +632,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -747,8 +707,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "collaboration_id",
           "role"
         ],
@@ -798,17 +756,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -878,8 +831,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "collaboration_id",
           "role"
         ],
@@ -923,17 +874,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1001,8 +947,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "deleted"
         ],
         "title": "DeleteResult",
@@ -1063,17 +1007,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1134,10 +1073,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "BoxSharedLink",
         "type": "object",
         "x-sdl": "entity"
@@ -1184,17 +1119,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1255,10 +1185,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "BoxSharedLink",
         "type": "object",
         "x-sdl": "entity"
@@ -1305,17 +1231,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1383,8 +1304,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "deleted"
         ],
         "title": "DeleteResult",
@@ -1429,17 +1348,12 @@
           "BoxComment": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -1516,8 +1430,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "comment_id",
               "message"
             ],
@@ -1528,17 +1440,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1604,8 +1511,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "comments"
         ],
         "title": "CommentList",
@@ -1654,17 +1559,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1741,8 +1641,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "comment_id",
           "message"
         ],
@@ -1786,17 +1684,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1864,8 +1757,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "deleted"
         ],
         "title": "DeleteResult",
@@ -1926,17 +1817,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2006,8 +1892,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "task_id",
           "action"
         ],
@@ -2099,17 +1983,12 @@
           "BoxTask": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -2179,8 +2058,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "task_id",
               "action"
             ],
@@ -2191,17 +2068,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2267,8 +2139,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "tasks"
         ],
         "title": "TaskList",
@@ -2311,17 +2181,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2389,8 +2254,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "deleted"
         ],
         "title": "DeleteResult",
@@ -2439,17 +2302,12 @@
           "FolderItem": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -2530,8 +2388,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "item_id",
               "name",
               "item_type"
@@ -2543,17 +2399,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2619,8 +2470,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "FolderItemList",
@@ -2663,17 +2512,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2765,8 +2609,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "file_id",
           "name"
         ],
@@ -2810,17 +2652,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2892,8 +2729,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "name",
           "content_base64"
         ],
@@ -2949,17 +2784,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3026,8 +2856,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "file_id",
           "name"
         ],
@@ -3083,17 +2911,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3185,8 +3008,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "file_id",
           "name"
         ],
@@ -3242,17 +3063,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3344,8 +3160,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "file_id",
           "name"
         ],
@@ -3389,17 +3203,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3467,8 +3276,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "deleted"
         ],
         "title": "DeleteResult",
@@ -3519,17 +3326,12 @@
           "FolderItem": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -3610,8 +3412,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "item_id",
               "name",
               "item_type"
@@ -3623,17 +3423,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3699,8 +3494,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "FolderItemList",
@@ -3741,17 +3534,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3838,8 +3626,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "folder_id",
           "name"
         ],
@@ -3889,17 +3675,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3986,8 +3767,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "folder_id",
           "name"
         ],
@@ -4041,17 +3820,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4138,8 +3912,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "folder_id",
           "name"
         ],
@@ -4187,17 +3959,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4265,8 +4032,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "deleted"
         ],
         "title": "DeleteResult",
@@ -4303,17 +4068,12 @@
           "MetadataTemplate": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -4389,8 +4149,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "template_key",
               "display_name",
               "scope"
@@ -4402,17 +4160,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4478,8 +4231,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "templates"
         ],
         "title": "MetadataTemplateList",
@@ -4534,17 +4285,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4613,8 +4359,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "template_key"
         ],
         "title": "MetadataInstance",
@@ -4675,17 +4419,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4754,8 +4493,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "template_key"
         ],
         "title": "MetadataInstance",
@@ -4846,17 +4583,12 @@
           "BoxFileVersion": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -4934,8 +4666,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "version_id"
             ],
             "title": "BoxFileVersion",
@@ -4945,17 +4675,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -5021,8 +4746,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "versions"
         ],
         "title": "VersionList",
@@ -5071,17 +4794,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -5159,8 +4877,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "version_id"
         ],
         "title": "BoxFileVersion",
@@ -5209,17 +4925,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -5287,8 +4998,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "deleted"
         ],
         "title": "DeleteResult",
@@ -5351,17 +5060,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -5444,8 +5148,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "webhook_id",
           "target_type",
           "target_id",
@@ -5485,17 +5187,12 @@
           "BoxWebhook": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -5578,8 +5275,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "webhook_id",
               "target_type",
               "target_id",
@@ -5592,17 +5287,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -5668,8 +5358,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "webhooks"
         ],
         "title": "WebhookList",
@@ -5712,17 +5400,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -5790,8 +5473,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "deleted"
         ],
         "title": "DeleteResult",
@@ -5840,17 +5521,12 @@
           "ContentAuditFinding": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -5921,8 +5597,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "finding_type",
               "item_name",
               "detail"
@@ -5934,17 +5608,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -6010,8 +5679,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "findings"
         ],
         "title": "ContentAudit",
@@ -6028,7 +5695,7 @@
   "signals": [],
   "schedules": [],
   "required_scopes": [],
-  "icon_size_bytes": 299,
+  "icon_size_bytes": 1749,
   "lifecycle": {
     "health_check": {
       "interval_sec": 60
@@ -6047,22 +5714,15 @@
   ],
   "panels": [
     {
-      "panel_id": "secrets",
-      "slot": "right",
-      "title": "Secrets",
-      "tree": {},
-      "icon": "KeyRound",
-      "refresh": "manual",
-      "center_overlay": false
-    },
-    {
       "panel_id": "box_sidebar",
       "slot": "left",
       "title": "Box",
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": false
+      "center_overlay": false,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "box_connect_help",
@@ -6071,7 +5731,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": false
+      "center_overlay": false,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "box_folders",
@@ -6080,7 +5742,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "box_audit",
@@ -6089,7 +5753,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "box_settings",
@@ -6098,7 +5764,62 @@
       "tree": {},
       "icon": "Settings",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     }
-  ]
+  ],
+  "pricing": {
+    "model": "per_action",
+    "currency": "credits",
+    "monthly_price": 0,
+    "free_tools": [
+      "connect_box",
+      "disconnect_box",
+      "list_connections"
+    ],
+    "tool_prices": {
+      "connect_box": 0,
+      "disconnect_box": 0,
+      "list_connections": 0,
+      "list_collaborations": 8,
+      "create_collaboration": 16,
+      "update_collaboration": 16,
+      "remove_collaboration": 16,
+      "create_shared_link": 16,
+      "get_shared_link": 8,
+      "clear_shared_link": 16,
+      "list_comments": 8,
+      "add_comment": 16,
+      "delete_comment": 16,
+      "create_task": 16,
+      "assign_task": 16,
+      "list_tasks": 8,
+      "delete_task": 16,
+      "list_folder_items": 8,
+      "get_file": 8,
+      "download_file": 16,
+      "upload_file": 16,
+      "update_file": 16,
+      "copy_file": 16,
+      "delete_file": 16,
+      "search_files": 8,
+      "get_folder": 8,
+      "create_folder": 16,
+      "rename_or_move_folder": 16,
+      "delete_folder": 16,
+      "list_metadata_templates": 8,
+      "get_metadata": 8,
+      "set_metadata": 16,
+      "delete_metadata": 16,
+      "list_file_versions": 8,
+      "promote_file_version": 16,
+      "delete_file_version": 16,
+      "create_webhook": 16,
+      "list_webhooks": 8,
+      "delete_webhook": 16,
+      "audit_content_health": 20
+    },
+    "notes": "Standard platform scale {0, 8, 16, 20, 40}. 0 = access setup and harmless discovery. 8 = read/list/search. 16 = standard single mutation/CRUD. 20 = bulk or heavy audit operation."
+  }
 }
